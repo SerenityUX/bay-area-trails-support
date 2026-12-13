@@ -1,0 +1,19 @@
+# Bay Area Trails support
+
+## Finding a trail
+
+Use Search to find a trail, park or county. Clear Filters on Discover if a result is missing. A section can start at a mapped endpoint without public access or parking. Check park notices before you go.
+
+## Location and offline use
+
+Select Download before leaving. The local map and GPX are available in Profile under Downloads. Use Map options to switch to offline terrain. Offline maps cover the route area. Outside links and Apple directions may need an internet connection.
+
+If your position is missing, check Location Services and the app’s permission in Settings. GPS can be unreliable under trees or in canyons. Keep a backup map available. The app does not provide emergency assistance or check current closures.
+
+## Missing photos
+
+Finish a hike and open the trek in Journal. Choose Connect Photos. If access is limited, check which photos you allowed in Settings. Only photos with a capture time inside the hike interval can appear. Screenshots and videos are excluded.
+
+## Getting help
+
+For a problem report, include the trail name, iOS version and what you tapped. Omit personal details and precise locations. Use the support contact on the app’s App Store listing.
