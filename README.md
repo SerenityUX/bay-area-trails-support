@@ -16,4 +16,4 @@ Finish a hike and open the trek in Journal. Choose Connect Photos. If access is 
 
 ## Getting help
 
-For a problem report, include the trail name, iOS version and what you tapped. Omit personal details and precise locations. Use the support contact on the app’s App Store listing.
+[Report a problem on GitHub](https://github.com/SerenityUX/bay-area-trails-support/issues/new) with the trail name, iOS version and steps to reproduce the problem. Reports are public and require a GitHub account. Leave out personal information, photos and precise locations.

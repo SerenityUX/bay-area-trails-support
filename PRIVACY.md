@@ -28,4 +28,4 @@ Saved information stays until you remove it or delete the app from your device. 
 
 ## Questions
 
-For privacy questions use the support contact listed for Bay Area Trails on the App Store. Do not include sensitive details in public requests.
+[Ask a privacy question on GitHub](https://github.com/SerenityUX/bay-area-trails-support/issues/new). Reports are public and require a GitHub account. Leave out personal information, photos and precise locations.
