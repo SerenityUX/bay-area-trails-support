@@ -6,7 +6,7 @@ Use Search to find a trail, park or county. Clear Filters on Discover if a resul
 
 ## Location and offline use
 
-Select Download before leaving. The local map and GPX are available in Profile under Downloads. Use Map options to switch to offline terrain. Offline maps cover the route area. Outside links and Apple directions may need an internet connection.
+Select Download before leaving. In Settings, open Downloads to find your trails. Tap Map to see the route or Export GPX to share it. The route view uses Apple Maps on Wi-Fi or cellular and switches to local terrain automatically when your device is offline. Offline maps cover the route area. Outside links and Apple directions may need an internet connection.
 
 If your position is missing, check Location Services and the app’s permission in Settings. GPS can be unreliable under trees or in canyons. Keep a backup map available. The app does not provide emergency assistance or check current closures.
 
